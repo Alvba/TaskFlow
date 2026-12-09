@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  pointer-events: none;
+  user-select: none;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: white;
+}
+
+.buscador {
+  width: 300px;
+  background-color: #f1eff8;
+  color: #999;
+  font-size: 13px;
+  padding: 10px 16px;
+  border-radius: 20px;
+}
+
+.buscador i {
+  margin-right: 8px;
+}
+
+.derecha {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.campana {
+  position: relative;
+  font-size: 22px;
+  color: #555;
+}
+
+.numero {
+  position: absolute;
+  top: -2px;
+  right: -5px;
+  background-color: #ef4444;
+  color: white;
+  font-size: 9px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 13px;
+}
+
+.avatar {
+  background-color: #7c3aed;
+  color: white;
+  font-weight: bold;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+}
