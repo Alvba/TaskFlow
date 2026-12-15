@@ -7,19 +7,69 @@
 body {
   display: flex;
   min-height: 100vh;
-  margin: 0;
   font-family: Arial, sans-serif;
-  background-color: white;
-  pointer-events: none;
-  user-select: none;
+  color: #1e1b4b;
+  background-color: #ffffff;
 }
 
+.tarjeta {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 20px 25px;
+  box-shadow: 0 2px 10px rgba(76, 29, 149, 0.08);
+}
 
-/* --- 1. SIDEMENU MORADO --- */
+.titulo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.titulo i {
+  font-size: 18px;
+  color: #7c3aed;
+}
+
+.boton {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.boton-secundario {
+  background-color: #ffffff;
+  border: 1px solid #e5e1f5;
+  color: #555;
+  font-size: 12px;
+}
+
+.boton-secundario:hover {
+  border-color: #c4b5fd;
+}
+
+.boton-principal {
+  background-color: #7c3aed;
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+  padding: 0 18px;
+}
+
+.boton-principal:hover {
+  background-color: #6d28d9;
+}
+
 .sidebar {
   width: 220px;
   background-color: #4c1d95;
-  color: white;
+  color: #ffffff;
   padding: 20px;
   display: flex;
   flex-direction: column;
@@ -34,6 +84,10 @@ body {
   font-weight: bold;
   margin-bottom: 30px;
   color: #e9d5ff;
+}
+
+.logo i {
+  font-size: 24px;
 }
 
 nav {
@@ -52,10 +106,14 @@ nav a {
   border-radius: 6px;
 }
 
+nav a i {
+  font-size: 17px;
+}
+
 nav a:hover,
 nav a.activo {
   background-color: #6d28d9;
-  color: white;
+  color: #ffffff;
 }
 
 .footer-box {
@@ -68,18 +126,17 @@ nav a.activo {
   line-height: 1.4;
 }
 
-.footer-box svg {
+.footer-box i {
+  display: block;
+  font-size: 30px;
   color: #c4b5fd;
   margin-bottom: 8px;
 }
 
-
-/* --- 2. ZONA DERECHA Y HEADER --- */
 .zona-derecha {
   flex: 1;
   display: flex;
   flex-direction: column;
-  background-color: white;
 }
 
 .barra {
@@ -87,7 +144,6 @@ nav a.activo {
   justify-content: space-between;
   align-items: center;
   padding: 15px 30px;
-  background-color: white;
 }
 
 .buscador {
@@ -120,7 +176,7 @@ nav a.activo {
   top: -2px;
   right: -5px;
   background-color: #ef4444;
-  color: white;
+  color: #ffffff;
   font-size: 9px;
   width: 13px;
   height: 13px;
@@ -131,7 +187,7 @@ nav a.activo {
 
 .avatar {
   background-color: #7c3aed;
-  color: white;
+  color: #ffffff;
   font-weight: bold;
   width: 40px;
   height: 40px;
@@ -140,14 +196,20 @@ nav a.activo {
   line-height: 40px;
 }
 
-/* --- CONTENIDO PRINCIPAL + PANEL DERECHO --- */
 .contenido {
-  padding: 30px;
   flex: 1;
+  display: flex;
+  gap: 24px;
+  padding: 30px;
+  background-color: #f8f7fc;
+}
+
+.zona-tareas {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 20px;
-  background-color: #f8f7fc;
 }
 
 .bienvenida {
@@ -191,27 +253,6 @@ nav a.activo {
   color: #7c3aed;
 }
 
-
-.nueva-tarea {
-  background-color: white;
-  border-radius: 14px;
-  padding: 20px 25px;
-  box-shadow: 0 2px 10px rgba(76, 29, 149, 0.08);
-}
-
-.nueva-tarea h3 {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 16px;
-  margin-bottom: 15px;
-}
-
-.nueva-tarea h3 i {
-  font-size: 20px;
-  color: #7c3aed;
-}
-
 .form-tarea {
   display: flex;
   gap: 10px;
@@ -230,189 +271,139 @@ nav a.activo {
   border-color: #7c3aed;
 }
 
-.opcion {
+.panel-lateral {
+  width: 240px;
   display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 0 12px;
-  background-color: white;
-  border: 1px solid #e5e1f5;
-  border-radius: 8px;
-  font-size: 12px;
-  font-family: inherit;
-  color: #555;
-  cursor: pointer;
+  flex-direction: column;
+  gap: 16px;
 }
 
-.btn-anadir {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  padding: 0 18px;
-  background-color: #7c3aed;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: bold;
-  font-family: inherit;
-  cursor: pointer;
-}
-
-.btn-anadir:hover {
-  background-color: #6d28d9;
-  justify-content: space-between;
-  align-items: stretch;
-  gap: 24px;
-}
-
-.zona-tareas {
-  flex: 1;
-}
-
-/* --- 3. PANEL DE PROGRESO --- */
 .panel-progreso {
-  width: 280px;
-  background-color: #faf8ff;
-  border: 1px solid #ede9fe;
-  border-radius: 12px;
-  padding: 24px 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-/* Sección progreso */
-.seccion-progreso {
-  text-align: center;
   flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  padding: 20px;
 }
 
-.seccion-progreso h3 {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  font-size: 19px;
-  color: #1e1b4b;
-  margin-bottom: 18px;
+.progreso {
+  text-align: center;
 }
 
-.seccion-progreso h3 i {
-  color: #7c3aed;
-}
-
-.circulo-progreso {
-  width: 125px;
-  height: 125px;
-  border-radius: 50%;
-  margin: 0 auto 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: conic-gradient(#7c3aed 0% 33.3%, #e9d5ff 33.3% 100%);
+.anillo {
   position: relative;
+  width: 110px;
+  height: 110px;
+  margin: 5px auto 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: conic-gradient(#4ade80 0% 33%, #eceaf3 33% 100%);
 }
 
-.circulo-progreso::before {
+.anillo::before {
   content: "";
-  width: 96px;
-  height: 96px;
-  background-color: #faf8ff;
-  border-radius: 50%;
   position: absolute;
+  inset: 11px;
+  border-radius: 50%;
+  background-color: #ffffff;
 }
 
-.circulo-progreso span {
+.anillo span {
   position: relative;
+  font-size: 24px;
   font-weight: bold;
-  font-size: 22px;
-  color: #4c1d95;
+  color: #1e1b4b;
 }
 
-.texto-tareas {
-  font-size: 15px;
-  font-weight: 500;
-  color: #4b5563;
+.progreso p {
+  font-size: 12px;
+  line-height: 1.4;
 }
 
 .separador {
   border: none;
-  border-top: 1px solid #e5e7eb;
+  border-top: 1px solid #e5e1f5;
+  margin: 18px 0;
 }
 
-/* Sección categorías */
-.seccion-categorias {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+.subtitulo {
+  font-size: 14px;
+  margin-bottom: 12px;
 }
 
-.seccion-categorias h4 {
-  font-size: 17px;
-  color: #1e1b4b;
-  margin-bottom: 16px;
-}
-
-.seccion-categorias ul {
+.categorias {
   list-style: none;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 16px;
+  gap: 10px;
 }
 
-.seccion-categorias li {
+.categorias li {
   display: flex;
   align-items: center;
-  gap: 12px;
-  font-size: 15px;
+  gap: 10px;
+  font-size: 13px;
   color: #374151;
 }
 
 .orbe {
-  width: 13px;
-  height: 13px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
-  display: inline-block;
   flex-shrink: 0;
 }
 
-.orbe.diseno   { background-color: #ec4899; }
-.orbe.backend  { background-color: #8b5cf6; }
-.orbe.frontend { background-color: #3b82f6; }
-.orbe.docs     { background-color: #10b981; }
-.orbe.bug      { background-color: #ef4444; }
+.contador {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: bold;
+}
 
-/* Cuadro trofeo */
+.orbe.diseno {
+  background-color: #8b5cf6;
+}
+
+.orbe.backend {
+  background-color: #f97316;
+}
+
+.orbe.frontend {
+  background-color: #6366f1;
+}
+
+.orbe.docs {
+  background-color: #22c55e;
+}
+
+.orbe.bug {
+  background-color: #ef4444;
+}
+
 .cuadro-trofeo {
-  background-color: #f3e8ff;
-  border-radius: 10px;
-  padding: 18px 16px;
+  background: linear-gradient(180deg, #ede9fe, #ddd6fe);
+  border-radius: 14px;
+  padding: 20px 16px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 14px;
-  color: #4c1d95;
+  text-align: center;
+  gap: 4px;
 }
 
 .cuadro-trofeo i {
-  font-size: 28px;
-  color: #7c3aed;
-}
-
-.cuadro-trofeo strong {
-  display: block;
-  font-size: 16px;
+  font-size: 30px;
+  color: #f59e0b;
   margin-bottom: 4px;
 }
 
+.cuadro-trofeo strong {
+  font-size: 22px;
+}
+
 .cuadro-trofeo p {
-  font-size: 13px;
-  color: #6b21a8;
-  line-height: 1.3;
+  text-align: center;
+  font-size: 18px;
+}
+
+.cuadro-trofeo svg {
+  margin-top: 4px;
 }

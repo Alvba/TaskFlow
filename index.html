@@ -10,71 +10,29 @@
 
 <body>
 
-  <!-- Tu Sidemenu -->
   <aside class="sidebar">
     <div>
       <div class="logo">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <polyline points="9 11 12 14 22 4"></polyline>
-          <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-        </svg>
+        <i class="bi bi-check2-square"></i>
         <span>TaskFlow</span>
       </div>
 
       <nav>
-        <a href="#" class="activo">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
-          </svg>
-          <span>Inicio</span>
-        </a>
-
-        <a href="#">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <line x1="18" y1="20" x2="18" y2="10"></line>
-            <line x1="12" y1="20" x2="12" y2="4"></line>
-            <line x1="6" y1="20" x2="6" y2="14"></line>
-          </svg>
-          <span>Estadísticas</span>
-        </a>
-
-        <a href="#">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="3"></circle>
-            <path
-              d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l-.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z">
-            </path>
-          </svg>
-          <span>Configuración</span>
-        </a>
-
-        <a href="#">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="12" y1="16" x2="12" y2="12"></line>
-            <line x1="12" y1="8" x2="12.01" y2="8"></line>
-          </svg>
-          <span>Acerca de</span>
-        </a>
+        <a href="#" class="activo"><i class="bi bi-house-door-fill"></i> Inicio</a>
+        <a href="#"><i class="bi bi-bar-chart-fill"></i> Estadísticas</a>
+        <a href="#"><i class="bi bi-gear-fill"></i> Configuración</a>
+        <a href="#"><i class="bi bi-info-circle-fill"></i> Acerca de</a>
       </nav>
     </div>
 
     <div class="footer-box">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
-        <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z">
-        </path>
-        <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
-        <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
-      </svg>
-      <p>Organiza, avanza y alcanza tus objetivos!</p>
+      <i class="bi bi-rocket-takeoff-fill"></i>
+      <p>¡Organiza, avanza y alcanza tus objetivos!</p>
     </div>
   </aside>
 
-  <!-- Zona derecha (Header de alvaro + Contenido) -->
   <div class="zona-derecha">
-    
-    <!-- Header de Alvaro -->
+
     <header class="barra">
       <div class="buscador">
         <i class="bi bi-search"></i>
@@ -90,9 +48,78 @@
       </div>
     </header>
 
-    <!-- Contenido principal + Panel de progreso -->
     <main class="contenido">
-      <h1>Contenido principal</h1>
+
+      <div class="zona-tareas">
+
+        <section class="bienvenida">
+          <div class="bienvenida-contenido">
+            <span class="mano">👋</span>
+            <div>
+              <h2>¡Hola, equipo!</h2>
+              <p>Gestiona tus tareas de forma fácil y visual</p>
+            </div>
+          </div>
+          <svg class="trazo" width="120" height="50" viewBox="0 0 120 50" fill="none">
+            <path d="M2 45 C 30 45, 40 15, 60 28 S 90 40, 108 12" stroke="#a78bfa" stroke-width="2"
+              stroke-dasharray="4 4" />
+          </svg>
+          <i class="bi bi-send-fill avion"></i>
+        </section>
+
+        <section class="tarjeta">
+          <h3 class="titulo"><i class="bi bi-plus-circle-fill"></i> Añadir nueva tarea</h3>
+          <form class="form-tarea">
+            <input type="text" placeholder="Escribe una nueva tarea...">
+            <button type="button" class="boton boton-secundario">
+              <i class="bi bi-calendar3"></i> Sin fecha <i class="bi bi-chevron-down"></i>
+            </button>
+            <button type="button" class="boton boton-secundario">
+              <i class="bi bi-tag"></i> Sin categoría <i class="bi bi-chevron-down"></i>
+            </button>
+            <button type="button" class="boton boton-principal">
+              <i class="bi bi-plus-lg"></i> Añadir
+            </button>
+          </form>
+        </section>
+
+      </div>
+
+      <aside class="panel-lateral">
+
+        <section class="tarjeta panel-progreso">
+          <h3 class="titulo"><i class="bi bi-bar-chart-fill"></i> Tu progreso</h3>
+
+          <div class="progreso">
+            <div class="anillo">
+              <span>33%</span>
+            </div>
+            <p><strong>1</strong> de <strong>3</strong> tareas completadas</p>
+          </div>
+
+          <hr class="separador">
+
+          <h4 class="subtitulo">Categorías</h4>
+          <ul class="categorias">
+            <li><span class="orbe diseno"></span> Diseño <span class="contador">1</span></li>
+            <li><span class="orbe backend"></span> Backend <span class="contador">1</span></li>
+            <li><span class="orbe frontend"></span> Frontend <span class="contador">1</span></li>
+            <li><span class="orbe docs"></span> Docs <span class="contador">1</span></li>
+            <li><span class="orbe bug"></span> Bug <span class="contador">1</span></li>
+          </ul>
+        </section>
+
+        <section class="cuadro-trofeo">
+          <i class="bi bi-trophy-fill"></i>
+          <strong>¡Tú puedes!</strong>
+          <p>Pequeños pasos, grandes logros.</p>
+          <svg width="70" height="8" viewBox="0 0 70 8" fill="none">
+            <path d="M2 6 C 20 1, 45 1, 68 5" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </section>
+
+      </aside>
+
     </main>
 
   </div>
