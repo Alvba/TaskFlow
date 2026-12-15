@@ -14,7 +14,6 @@ body {
   user-select: none;
 }
 
-/* --- MI SIDEMENU --- */
 .sidebar {
   width: 220px;
   background-color: #4c1d95;
@@ -72,7 +71,6 @@ nav a.activo {
   margin-bottom: 8px;
 }
 
-/* --- CONTENEDOR DERECHO (HEADER DE ALVARO + CONTENIDO) --- */
 .zona-derecha {
   flex: 1;
   display: flex;
@@ -141,4 +139,121 @@ nav a.activo {
 .contenido {
   padding: 30px;
   flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #f8f7fc;
+}
+
+.bienvenida {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(90deg, #ede9fe, #ddd6fe);
+  border-radius: 14px;
+  padding: 25px 30px;
+}
+
+.bienvenida-contenido {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mano {
+  font-size: 40px;
+}
+
+.bienvenida h2 {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.bienvenida p {
+  font-size: 14px;
+}
+
+.trazo {
+  position: absolute;
+  right: 75px;
+  bottom: 12px;
+}
+
+.avion {
+  position: absolute;
+  right: 30px;
+  top: 18px;
+  font-size: 40px;
+  color: #7c3aed;
+}
+
+
+.nueva-tarea {
+  background-color: white;
+  border-radius: 14px;
+  padding: 20px 25px;
+  box-shadow: 0 2px 10px rgba(76, 29, 149, 0.08);
+}
+
+.nueva-tarea h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.nueva-tarea h3 i {
+  font-size: 20px;
+  color: #7c3aed;
+}
+
+.form-tarea {
+  display: flex;
+  gap: 10px;
+}
+
+.form-tarea input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #e5e1f5;
+  border-radius: 8px;
+  font-size: 13px;
+  outline: none;
+}
+
+.form-tarea input:focus {
+  border-color: #7c3aed;
+}
+
+.opcion {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 12px;
+  background-color: white;
+  border: 1px solid #e5e1f5;
+  border-radius: 8px;
+  font-size: 12px;
+  font-family: inherit;
+  color: #555;
+  cursor: pointer;
+}
+
+.btn-anadir {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 18px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.btn-anadir:hover {
+  background-color: #6d28d9;
 }
