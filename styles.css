@@ -15,9 +15,15 @@ body {
   background-color: #1e293b;
   color: white;
   padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-size: 22px;
   font-weight: bold;
   margin-bottom: 30px;
@@ -31,6 +37,9 @@ nav {
 }
 
 nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   color: #cbd5e1;
   text-decoration: none;
   padding: 10px 15px;
@@ -41,6 +50,21 @@ nav a:hover,
 nav a.activo {
   background-color: #334155;
   color: white;
+}
+
+.footer-box {
+  background-color: #334155;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.footer-box svg {
+  color: #38bdf8;
+  margin-bottom: 8px;
 }
 
 .contenido {
