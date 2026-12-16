@@ -69,18 +69,97 @@
 
         <section class="tarjeta">
           <h3 class="titulo"><i class="bi bi-plus-circle-fill"></i> Añadir nueva tarea</h3>
-          <form class="form-tarea">
-            <input type="text" placeholder="Escribe una nueva tarea...">
-            <button type="button" class="boton boton-secundario">
+          <div class="form-tarea">
+            <div class="campo-texto">Escribe una nueva tarea...</div>
+            <div class="boton boton-secundario">
               <i class="bi bi-calendar3"></i> Sin fecha <i class="bi bi-chevron-down"></i>
-            </button>
-            <button type="button" class="boton boton-secundario">
+            </div>
+            <div class="boton boton-secundario">
               <i class="bi bi-tag"></i> Sin categoría <i class="bi bi-chevron-down"></i>
-            </button>
-            <button type="button" class="boton boton-principal">
+            </div>
+            <div class="boton boton-principal">
               <i class="bi bi-plus-lg"></i> Añadir
-            </button>
-          </form>
+            </div>
+          </div>
+        </section>
+
+        <section class="tablero">
+
+          <!-- Columna 1: Por hacer (Amarillo claro) -->
+          <div class="tarjeta columna col-amarilla">
+            <div class="columna-header">
+              <span class="estado-punto pendiente"></span>
+              <h4>Por hacer</h4>
+              <span class="badge-total">3</span>
+            </div>
+            <div class="lista-tareas">
+              <div class="item-tarea">
+                <p class="tarea-nombre">Diseñar la nueva interfaz</p>
+                <div class="tarea-meta">
+                  <span class="tarea-fecha"><i class="bi bi-calendar3"></i> 18 Dic</span>
+                  <span class="tag diseno">Diseño</span>
+                </div>
+              </div>
+              <div class="item-tarea">
+                <p class="tarea-nombre">Implementar modo oscuro</p>
+                <div class="tarea-meta">
+                  <span class="tarea-fecha"><i class="bi bi-calendar3"></i> 20 Dic</span>
+                  <span class="tag frontend">Frontend</span>
+                </div>
+              </div>
+              <div class="item-tarea">
+                <p class="tarea-nombre">Revisar documentación</p>
+                <div class="tarea-meta">
+                  <span class="tarea-fecha"><i class="bi bi-calendar3"></i> 22 Dic</span>
+                  <span class="tag docs">Docs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna 2: En proceso (Azul claro) -->
+          <div class="tarjeta columna col-azul">
+            <div class="columna-header">
+              <span class="estado-punto proceso"></span>
+              <h4>En proceso</h4>
+              <span class="badge-total">2</span>
+            </div>
+            <div class="lista-tareas">
+              <div class="item-tarea">
+                <p class="tarea-nombre">Optimizar rendimiento</p>
+                <div class="tarea-meta">
+                  <span class="tarea-fecha"><i class="bi bi-calendar3"></i> 16 Dic</span>
+                  <span class="tag backend">Backend</span>
+                </div>
+              </div>
+              <div class="item-tarea">
+                <p class="tarea-nombre">Corregir errores</p>
+                <div class="tarea-meta">
+                  <span class="tarea-fecha"><i class="bi bi-calendar3"></i> 17 Dic</span>
+                  <span class="tag bug">Bug</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna 3: Completadas (Verde claro) -->
+          <div class="tarjeta columna col-verde">
+            <div class="columna-header">
+              <span class="estado-punto completada"></span>
+              <h4>Completadas</h4>
+              <span class="badge-total">1</span>
+            </div>
+            <div class="lista-tareas">
+              <div class="item-tarea hecha">
+                <p class="tarea-nombre">Crear bases de datos</p>
+                <div class="tarea-meta">
+                  <span class="tarea-fecha"><i class="bi bi-calendar3"></i> 14 Dic</span>
+                  <span class="tag backend">Backend</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </section>
 
       </div>
